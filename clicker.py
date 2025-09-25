@@ -35,7 +35,7 @@ while pa.pixel(531, 575)==(19,19,19):
     #if pa.pixel(1300,314) == (255, 255, 255):
       #pa.click(1300,314) # sempre que possivel, compra mina
     #if pa.pixel(1293,227) == (255, 255, 255):
-      #pa.click(1293,227) # sempre que possivel, compra escavadeira
+      #pa.click(1293,227) # sempre que possivel, compra fazenda
     #if pa.pixel(1299,164) == (255, 255, 255):
       #pa.click(1299,164) # sempre que possivel, compra vovó
 
